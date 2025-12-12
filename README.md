@@ -19,7 +19,7 @@ AI-powered Personal Document Q&A Assistant using RAG (Retrieval-Augmented Genera
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/Shyam-Pokar/doc-qa-rag. git
+git clone https://github.com/Shyam-Code-151/rag-document-assistant. git
 cd doc-qa-rag
 ```
 
