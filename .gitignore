@@ -1,0 +1,31 @@
+# Environment variables (IMPORTANT - contains API keys!)
+.env
+
+# Vector database
+chroma/
+chroma_db/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*. pyd
+
+# Virtual environment
+. venv/
+venv/
+env/
+
+# IDE
+. vscode/
+. idea/
+*. swp
+
+# OS files
+.DS_Store
+Thumbs. db
+
+# Temporary files
+*.tmp
+*.temp
+*. log
