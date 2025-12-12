@@ -13,7 +13,7 @@ AI-powered Personal Document Q&A Assistant using RAG (Retrieval-Augmented Genera
 - **LLM Framework:** LangChain
 - **Embeddings:** HuggingFace (all-MiniLM-L6-v2)
 - **Vector DB:** ChromaDB
-- **LLM:** Groq / Google Gemini
+- **LLM:**  Google Gemini
 
 ## 🚀 Quick Start
 
